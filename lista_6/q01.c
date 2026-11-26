@@ -31,7 +31,7 @@ int main(){
 
 int *acharPrimeiroPar(int *vet, int tam)
 {
-    for(int i = 0; i < TAM; i++){
+    for(int i = 0; i < tam; i++){
             if(!(*(vet + i) % 2))
             {
                 return (vet + i);
@@ -42,14 +42,14 @@ int *acharPrimeiroPar(int *vet, int tam)
 
 void preencherVetor(int *vet, int tam)
 {
-    for(int i = 0; i < TAM; i++){
+    for(int i = 0; i < tam; i++){
         *(vet + i) = rand() % LIM;
     }
 }
 
 int exibirVetor(int *vet, int tam)
 {
-    for(int i = 0; i < TAM; i++){
+    for(int i = 0; i < tam; i++){
         printf("%d [%p]\n", *(vet + i), vet + i);
     }
 }
