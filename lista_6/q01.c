@@ -10,7 +10,12 @@ int exibirVetor(int *vet, int tam);
 
 int main(){
     srand(time(NULL));
-    int vet[TAM];
+    int *vet = (int *) malloc(TAM * sizeof(int));
+    if(vet == NULL)
+    {
+        puts("Espaço insuficiente na Heap.");
+        exit(1);
+    }
 
     preencherVetor(vet, TAM);
 
@@ -25,6 +30,9 @@ int main(){
     else{
         puts("Nenhum par encontrado no vetor.");
     }
+
+    free(vet);
+    vet = NULL;
 
     return 0;
 }
